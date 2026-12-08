@@ -1,5 +1,5 @@
-import { Matricula } from 'src/matriculas/matricula.entity';
 import { Column, Entity, OneToMany, PrimaryGeneratedColumn } from 'typeorm';
+import { Matricula } from '../matriculas/matricula.entity';
 
 @Entity('alunos')
 export class Aluno {

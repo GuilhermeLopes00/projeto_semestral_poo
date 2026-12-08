@@ -12,11 +12,14 @@ export class AlunosService {
     private readonly repositorio: Repository<Aluno>,
   ) {}
   async listar(): Promise<Aluno[]> {
-    return await this.repositorio.find();
+    return await this.repositorio.find({ relations: ['matriculas'] });
   }
 
   async buscar(id: number): Promise<Aluno> {
-    const aluno = await this.repositorio.findOneBy({ id });
+    const aluno = await this.repositorio.findOne({
+      where: { id },
+      relations: ['matriculas'],
+    });
     if (!aluno) throw new NotFoundException(`Aluno ${id} não encontrado`);
     return aluno;
   }
@@ -32,7 +35,7 @@ export class AlunosService {
     return await this.repositorio.save(aluno);
   }
 
-  async deletar(id: number): Promise<void> {
+  async remover(id: number): Promise<void> {
     const aluno = await this.buscar(id);
     await this.repositorio.remove(aluno);
   }

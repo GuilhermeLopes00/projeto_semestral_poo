@@ -1,5 +1,4 @@
-import { IsNotEmpty, IsOptional, IsString } from 'class-validator';
-import { Matricula } from 'src/matriculas/matricula.entity';
+import { IsNotEmpty, IsString } from 'class-validator';
 
 export class CriarAlunoDTO {
   @IsString()
@@ -17,8 +16,4 @@ export class CriarAlunoDTO {
   @IsString()
   @IsNotEmpty()
   telefone!: string;
-
-  @IsOptional()
-  @IsNotEmpty()
-  matricula?: Matricula[];
 }

@@ -41,7 +41,7 @@ export class AlunosController {
   }
 
   @Delete(':id')
-  async deletar(@Param('id', ParseIntPipe) id: number) {
-    return this.alunosService.deletar(id);
+  async remover(@Param('id', ParseIntPipe) id: number) {
+    return this.alunosService.remover(id);
   }
 }

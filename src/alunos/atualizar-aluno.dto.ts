@@ -1,5 +1,4 @@
 import { IsNotEmpty, IsOptional, IsString } from 'class-validator';
-import { Matricula } from 'src/matriculas/matricula.entity';
 
 export class AtualizarAlunoDTO {
   @IsOptional()
@@ -21,8 +20,4 @@ export class AtualizarAlunoDTO {
   @IsOptional()
   @IsNotEmpty()
   telefone?: string;
-
-  @IsOptional()
-  @IsNotEmpty()
-  matriculas?: Matricula[];
 }
