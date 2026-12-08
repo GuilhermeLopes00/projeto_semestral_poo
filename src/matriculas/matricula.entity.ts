@@ -1,6 +1,6 @@
-import { Aluno } from 'src/alunos/aluno.entity';
-import { Plano } from 'src/planos/plano.entity';
 import { Column, Entity, ManyToOne, PrimaryGeneratedColumn } from 'typeorm';
+import { Plano } from '../planos/plano.entity';
+import { Aluno } from '../alunos/aluno.entity';
 
 @Entity('matriculas')
 export class Matricula {
@@ -19,6 +19,6 @@ export class Matricula {
   @Column({ type: 'date' })
   dataFim!: string;
 
-  @Column({ default: 'ATIVA' })
-  status!: string;
+  @Column({ default: true })
+  ativo!: boolean;
 }
