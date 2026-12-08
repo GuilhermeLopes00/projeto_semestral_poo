@@ -63,6 +63,7 @@ A data de fim da matrícula é calculada automaticamente pela duração do plano
 ## Autores
 
 Guilherme Lopes – @GuilhermeLopes00
+
 Giovana Gomes da Silva – @GiovanaGomesdaSilva
 
 ...
