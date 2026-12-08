@@ -4,6 +4,6 @@ import { PlanosService } from './planos.service';
 
 @Module({
   controllers: [PlanosController],
-  providers: [PlanosService]
+  providers: [PlanosService],
 })
 export class PlanosModule {}

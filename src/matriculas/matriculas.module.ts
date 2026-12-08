@@ -4,6 +4,6 @@ import { MatriculasService } from './matriculas.service';
 
 @Module({
   controllers: [MatriculasController],
-  providers: [MatriculasService]
+  providers: [MatriculasService],
 })
 export class MatriculasModule {}
