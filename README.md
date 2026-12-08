@@ -1,6 +1,6 @@
 # Projeto Semestral - Academia
 
-Este é nosso projeto semestral seguindo uma API para uma academia, realizando o cadastro de alunos, planos e matrículas. 
+Este é o nosso projeto semestral: uma API REST para uma academia, que faz o cadastro de alunos, planos e matrículas.
 
 ## Tecnologias
 
@@ -19,10 +19,10 @@ npm install
 
 2. Copie o `.env.example` para `.env` e preencha com os dados do seu PostgreSQL.
 
-3. Crie o banco e os planos iniciais (Mensal, Semestral e Anual):
+3. Crie o banco e cadastre os dados iniciais (planos Mensal, Semestral e Anual, 2 alunos e 2 matrículas de exemplo):
 
 ```bash
-npx ts-node src/criar-banco.ts
+npx ts-node src/seed.ts
 ```
 
 4. Inicie a API:
@@ -62,8 +62,5 @@ A data de fim da matrícula é calculada automaticamente pela duração do plano
 
 ## Autores
 
-Guilherme Lopes – @GuilhermeLopes00
-
-Giovana Gomes da Silva – @GiovanaGomesdaSilva
-
-...
+- Guilherme Lopes – [@GuilhermeLopes00](https://github.com/GuilhermeLopes00)
+- Giovana Gomes da Silva – [@GiovanaGomesdaSilva](https://github.com/GiovanaGomesdaSilva)
